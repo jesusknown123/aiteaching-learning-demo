@@ -39,6 +39,7 @@ AI 输出用于辅助教学，知识点判断和识别结果需要教师或学�
 
 ```sh
 npm ci
+node build.mjs
 cp .env.example .env
 ```
 
@@ -95,5 +96,5 @@ node --env-file=.env --env-file=.env.neo4j server.mjs
 
 ## 许可
 
-本仓库原创代码以 MIT License 发布。`public/vendor/` 中的 PDF.js、fflate 及字体等第三方文件继续遵循各自目录中的许可证和版权声明；MIT 许可不替代这些第三方许可。
+本仓库原创代码以 MIT License 发布。`node build.mjs` 会从 npm 依赖生成 `public/vendor/` 和 Worker 构建文件；生成的 PDF.js、fflate 及字体继续遵循各自的许可证和版权声明，MIT 许可不替代这些第三方许可。
 
