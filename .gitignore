@@ -1,0 +1,14 @@
+.runtime/
+.env
+node_modules/
+.env.*
+!.env.example
+!.env.neo4j.example
+dist/
+deployment/
+.openai/
+.hallmark/
+.DS_Store
+public/vendor/
+public/demo/exam-case.json
+public/demo/exam-case.jpg

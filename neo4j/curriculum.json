@@ -1,0 +1,1187 @@
+{
+  "数学": {
+    "subject": "数学",
+    "title": "人教A版数学 必修第一册",
+    "edition": "人教A版",
+    "chapters": [
+      "集合与常用逻辑用语",
+      "一元二次函数 方程和不等式",
+      "函数的概念与性质",
+      "指数函数与对数函数",
+      "三角函数"
+    ],
+    "source": {
+      "status": "教材封面与完整章节目录已核验",
+      "kind": "目录解析与核心知识整理",
+      "url": "https://www.pep.com.cn/",
+      "pdfPages": 270,
+      "sha256": "e70e7b3a6c80836a9af234e3f9eb92d1ff5ec358e48dc9bced59ac57c92d8878",
+      "method": "扫描版目录经视觉识别与人工核对，知识摘要独立整理；非全书逐字OCR",
+      "verifiedAt": "2026-11-15",
+      "toc": [
+        {
+          "name": "第一章 集合与常用逻辑用语",
+          "sections": [
+            {
+              "section": "1.1",
+              "title": "集合的概念",
+              "page": 2
+            },
+            {
+              "section": "1.2",
+              "title": "集合间的基本关系",
+              "page": 7
+            },
+            {
+              "section": "1.3",
+              "title": "集合的基本运算",
+              "page": 10
+            },
+            {
+              "section": "阅读与思考",
+              "title": "集合中元素的个数",
+              "page": 15
+            },
+            {
+              "section": "1.4",
+              "title": "充分条件与必要条件",
+              "page": 17
+            },
+            {
+              "section": "阅读与思考",
+              "title": "几何命题与充分条件、必要条件",
+              "page": 24
+            },
+            {
+              "section": "1.5",
+              "title": "全称量词与存在量词",
+              "page": 26
+            },
+            {
+              "section": "小结",
+              "title": "",
+              "page": 33
+            },
+            {
+              "section": "复习参考题1",
+              "title": "",
+              "page": 34
+            }
+          ]
+        },
+        {
+          "name": "第二章 一元二次函数、方程和不等式",
+          "sections": [
+            {
+              "section": "2.1",
+              "title": "等式性质与不等式性质",
+              "page": 37
+            },
+            {
+              "section": "2.2",
+              "title": "基本不等式",
+              "page": 44
+            },
+            {
+              "section": "2.3",
+              "title": "二次函数与一元二次方程、不等式",
+              "page": 50
+            },
+            {
+              "section": "小结",
+              "title": "",
+              "page": 56
+            },
+            {
+              "section": "复习参考题2",
+              "title": "",
+              "page": 57
+            }
+          ]
+        },
+        {
+          "name": "第三章 函数的概念与性质",
+          "sections": [
+            {
+              "section": "3.1",
+              "title": "函数的概念及其表示",
+              "page": 60
+            },
+            {
+              "section": "阅读与思考",
+              "title": "函数概念的发展历程",
+              "page": 75
+            },
+            {
+              "section": "3.2",
+              "title": "函数的基本性质",
+              "page": 76
+            },
+            {
+              "section": "信息技术应用",
+              "title": "用计算机绘制函数图象",
+              "page": 87
+            },
+            {
+              "section": "3.3",
+              "title": "幂函数",
+              "page": 89
+            },
+            {
+              "section": "探究与发现",
+              "title": "探究函数y=x+1/x的图象与性质",
+              "page": 92
+            },
+            {
+              "section": "3.4",
+              "title": "函数的应用（一）",
+              "page": 93
+            },
+            {
+              "section": "文献阅读与数学写作*",
+              "title": "函数的形成与发展",
+              "page": 97
+            },
+            {
+              "section": "小结",
+              "title": "",
+              "page": 99
+            },
+            {
+              "section": "复习参考题3",
+              "title": "",
+              "page": 100
+            }
+          ]
+        },
+        {
+          "name": "第四章 指数函数与对数函数",
+          "sections": [
+            {
+              "section": "4.1",
+              "title": "指数",
+              "page": 104
+            },
+            {
+              "section": "4.2",
+              "title": "指数函数",
+              "page": 111
+            },
+            {
+              "section": "阅读与思考",
+              "title": "放射性物质的衰减",
+              "page": 115
+            },
+            {
+              "section": "信息技术应用",
+              "title": "探究指数函数的性质",
+              "page": 120
+            },
+            {
+              "section": "4.3",
+              "title": "对数",
+              "page": 122
+            },
+            {
+              "section": "阅读与思考",
+              "title": "对数的发明",
+              "page": 128
+            },
+            {
+              "section": "4.4",
+              "title": "对数函数",
+              "page": 130
+            },
+            {
+              "section": "探究与发现",
+              "title": "互为反函数的两个函数图象间的关系",
+              "page": 135
+            },
+            {
+              "section": "4.5",
+              "title": "函数的应用（二）",
+              "page": 142
+            },
+            {
+              "section": "阅读与思考",
+              "title": "中外历史上的方程求解",
+              "page": 147
+            },
+            {
+              "section": "文献阅读与数学写作*",
+              "title": "对数概念的形成与发展",
+              "page": 157
+            },
+            {
+              "section": "小结",
+              "title": "",
+              "page": 158
+            },
+            {
+              "section": "复习参考题4",
+              "title": "",
+              "page": 159
+            }
+          ]
+        },
+        {
+          "name": "数学建模",
+          "sections": [
+            {
+              "section": "数学建模",
+              "title": "建立函数模型解决实际问题",
+              "page": 162
+            }
+          ]
+        },
+        {
+          "name": "第五章 三角函数",
+          "sections": [
+            {
+              "section": "5.1",
+              "title": "任意角和弧度制",
+              "page": 168
+            },
+            {
+              "section": "5.2",
+              "title": "三角函数的概念",
+              "page": 177
+            },
+            {
+              "section": "阅读与思考",
+              "title": "三角学与天文学",
+              "page": 186
+            },
+            {
+              "section": "5.3",
+              "title": "诱导公式",
+              "page": 188
+            },
+            {
+              "section": "5.4",
+              "title": "三角函数的图象与性质",
+              "page": 196
+            },
+            {
+              "section": "探究与发现",
+              "title": "函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期",
+              "page": 203
+            },
+            {
+              "section": "探究与发现",
+              "title": "利用单位圆的性质研究正弦函数、余弦函数的性质",
+              "page": 208
+            },
+            {
+              "section": "5.5",
+              "title": "三角恒等变换",
+              "page": 215
+            },
+            {
+              "section": "信息技术应用",
+              "title": "利用信息技术制作三角函数表",
+              "page": 224
+            },
+            {
+              "section": "5.6",
+              "title": "函数y=Asin(ωx+φ)",
+              "page": 231
+            },
+            {
+              "section": "5.7",
+              "title": "三角函数的应用",
+              "page": 242
+            },
+            {
+              "section": "阅读与思考",
+              "title": "振幅、周期、频率、相位",
+              "page": 250
+            },
+            {
+              "section": "小结",
+              "title": "",
+              "page": 251
+            },
+            {
+              "section": "复习参考题5",
+              "title": "",
+              "page": 253
+            }
+          ]
+        },
+        {
+          "name": "部分中英文词汇索引",
+          "sections": [
+            {
+              "section": "部分中英文词汇索引",
+              "title": "",
+              "page": 258
+            }
+          ]
+        }
+      ]
+    },
+    "nodes": [
+      {
+        "id": "m01",
+        "name": "集合的概念",
+        "chapter": 0,
+        "section": "1.1",
+        "summary": "用确定条件描述元素，区分属于与包含。",
+        "prerequisites": [],
+        "page": 2
+      },
+      {
+        "id": "m02",
+        "name": "集合的表示",
+        "chapter": 0,
+        "section": "1.1",
+        "summary": "列举法与描述法可以表示同一集合。",
+        "prerequisites": [
+          "m01"
+        ],
+        "page": 2
+      },
+      {
+        "id": "m03",
+        "name": "集合间的关系",
+        "chapter": 0,
+        "section": "1.2",
+        "summary": "从元素逐一验证子集与相等，空集是任意集合的子集。",
+        "prerequisites": [
+          "m01"
+        ],
+        "page": 7
+      },
+      {
+        "id": "m04",
+        "name": "交并补运算",
+        "chapter": 0,
+        "section": "1.3",
+        "summary": "交集同时满足，并集至少满足一个，补集需指定全集。",
+        "prerequisites": [
+          "m02",
+          "m03"
+        ],
+        "page": 10
+      },
+      {
+        "id": "m05",
+        "name": "区间与端点",
+        "chapter": 0,
+        "section": "1.3",
+        "summary": "交集候选端点应代回两个原条件检验；(-1,3]与[1,5)交集为[1,3]。",
+        "prerequisites": [
+          "m04"
+        ],
+        "page": 10
+      },
+      {
+        "id": "m06",
+        "name": "充分与必要条件",
+        "chapter": 0,
+        "section": "1.4",
+        "summary": "从p能推出q时，p是q的充分条件，q是p的必要条件。",
+        "prerequisites": [
+          "m03"
+        ],
+        "page": 17
+      },
+      {
+        "id": "m07",
+        "name": "全称与存在量词",
+        "chapter": 0,
+        "section": "1.5",
+        "summary": "全称说明任意对象，存在说明至少一个对象。",
+        "prerequisites": [
+          "m01"
+        ],
+        "page": 26
+      },
+      {
+        "id": "m08",
+        "name": "含量词命题的否定",
+        "chapter": 0,
+        "section": "1.5",
+        "summary": "否定时交换全称和存在量词，并否定命题内容。",
+        "prerequisites": [
+          "m07"
+        ],
+        "page": 26
+      },
+      {
+        "id": "m09",
+        "name": "不等式的性质",
+        "chapter": 1,
+        "section": "2.1",
+        "summary": "不等式两边乘除负数时须改变不等号方向。",
+        "prerequisites": [],
+        "page": 37
+      },
+      {
+        "id": "m10",
+        "name": "基本不等式",
+        "chapter": 1,
+        "section": "2.2",
+        "summary": "正数a,b满足a+b≥2√(ab)，等号当且仅当a=b。",
+        "prerequisites": [
+          "m09"
+        ],
+        "page": 44
+      },
+      {
+        "id": "m11",
+        "name": "二次函数与方程",
+        "chapter": 1,
+        "section": "2.3",
+        "summary": "二次函数零点对应二次方程实根，判别式决定根的个数。",
+        "prerequisites": [
+          "m09"
+        ],
+        "page": 50
+      },
+      {
+        "id": "m12",
+        "name": "一元二次不等式",
+        "chapter": 1,
+        "section": "2.3",
+        "summary": "先看开口、根与判别式，再用图像选满足条件的区间。",
+        "prerequisites": [
+          "m11",
+          "m05"
+        ],
+        "page": 50
+      },
+      {
+        "id": "m13",
+        "name": "函数的概念",
+        "chapter": 2,
+        "section": "3.1",
+        "summary": "定义域中每个x必须对应唯一函数值。",
+        "prerequisites": [
+          "m01"
+        ],
+        "page": 60
+      },
+      {
+        "id": "m14",
+        "name": "函数的定义域",
+        "chapter": 2,
+        "section": "3.1",
+        "summary": "分母非零，偶次根式被开方数非负；多个条件取交集。",
+        "prerequisites": [
+          "m05",
+          "m12",
+          "m13"
+        ],
+        "page": 60
+      },
+      {
+        "id": "m15",
+        "name": "函数的表示",
+        "chapter": 2,
+        "section": "3.1",
+        "summary": "解析式、表格和图像描述同一对应关系，分段函数按区间取式。",
+        "prerequisites": [
+          "m13"
+        ],
+        "page": 60
+      },
+      {
+        "id": "m16",
+        "name": "函数的单调性",
+        "chapter": 2,
+        "section": "3.2",
+        "summary": "在指定区间比较x增大时函数值变化；不能忽略区间。",
+        "prerequisites": [
+          "m15",
+          "m09"
+        ],
+        "page": 76
+      },
+      {
+        "id": "m17",
+        "name": "函数的最值",
+        "chapter": 2,
+        "section": "3.2",
+        "summary": "结合定义域和函数图像确定最大值、最小值是否取到。",
+        "prerequisites": [
+          "m14",
+          "m16"
+        ],
+        "page": 76
+      },
+      {
+        "id": "m18",
+        "name": "函数的奇偶性",
+        "chapter": 2,
+        "section": "3.2",
+        "summary": "先检查定义域关于原点对称，再比较f(-x)与f(x)。",
+        "prerequisites": [
+          "m14"
+        ],
+        "page": 76
+      },
+      {
+        "id": "m19",
+        "name": "幂函数",
+        "chapter": 2,
+        "section": "3.3",
+        "summary": "研究x的幂对应图像，注意指数对定义域和性质的影响。",
+        "prerequisites": [
+          "m14",
+          "m16"
+        ],
+        "page": 89
+      },
+      {
+        "id": "m20",
+        "name": "函数建模初步",
+        "chapter": 2,
+        "section": "3.4",
+        "summary": "从实际量的关系确定模型，并保留实际定义域和单位。",
+        "prerequisites": [
+          "m15",
+          "m17"
+        ],
+        "page": 93
+      },
+      {
+        "id": "m21",
+        "name": "指数与根式运算",
+        "chapter": 3,
+        "section": "4.1",
+        "summary": "分数指数与根式相联系，变形前检查底数和指数条件。",
+        "prerequisites": [],
+        "page": 104
+      },
+      {
+        "id": "m22",
+        "name": "指数函数",
+        "chapter": 3,
+        "section": "4.2",
+        "summary": "底数a>0且a≠1；a>1时递增，0<a<1时递减。",
+        "prerequisites": [
+          "m21",
+          "m16"
+        ],
+        "page": 111
+      },
+      {
+        "id": "m23",
+        "name": "对数的概念",
+        "chapter": 3,
+        "section": "4.3",
+        "summary": "log_a b=c等价于a^c=b，a>0且a≠1，b>0。",
+        "prerequisites": [
+          "m21"
+        ],
+        "page": 122
+      },
+      {
+        "id": "m24",
+        "name": "对数运算",
+        "chapter": 3,
+        "section": "4.3",
+        "summary": "积商幂的对数运算均需先保证真数与底数条件。",
+        "prerequisites": [
+          "m23"
+        ],
+        "page": 122
+      },
+      {
+        "id": "m25",
+        "name": "对数函数",
+        "chapter": 3,
+        "section": "4.4",
+        "summary": "定义域为正数，单调方向由底数与1的大小决定。",
+        "prerequisites": [
+          "m23",
+          "m16"
+        ],
+        "page": 130
+      },
+      {
+        "id": "m26",
+        "name": "函数零点",
+        "chapter": 3,
+        "section": "4.5",
+        "summary": "零点是函数值为零的自变量，不是坐标点；存在性需检查条件。",
+        "prerequisites": [
+          "m11",
+          "m15"
+        ],
+        "page": 142
+      },
+      {
+        "id": "m27",
+        "name": "二分法",
+        "chapter": 3,
+        "section": "4.5",
+        "summary": "连续函数区间两端异号可逐步折半逼近零点。",
+        "prerequisites": [
+          "m26"
+        ],
+        "page": 142
+      },
+      {
+        "id": "m28",
+        "name": "增长模型与应用",
+        "chapter": 3,
+        "section": "4.5",
+        "summary": "用数据与实际背景比较线性、指数、对数增长模型。",
+        "prerequisites": [
+          "m20",
+          "m22",
+          "m25"
+        ],
+        "page": 142
+      },
+      {
+        "id": "m29",
+        "name": "任意角与弧度制",
+        "chapter": 4,
+        "section": "5.1",
+        "summary": "弧度由弧长与半径之比定义，π弧度等于180°。",
+        "prerequisites": [],
+        "page": 168
+      },
+      {
+        "id": "m30",
+        "name": "三角函数的定义",
+        "chapter": 4,
+        "section": "5.2",
+        "summary": "利用单位圆坐标定义正弦、余弦与正切，注意正切定义域。",
+        "prerequisites": [
+          "m29"
+        ],
+        "page": 177
+      },
+      {
+        "id": "m31",
+        "name": "同角三角关系",
+        "chapter": 4,
+        "section": "5.2",
+        "summary": "sin²x+cos²x=1，tan x=sin x/cos x时要求cos x≠0。",
+        "prerequisites": [
+          "m30"
+        ],
+        "page": 177
+      },
+      {
+        "id": "m32",
+        "name": "诱导公式",
+        "chapter": 4,
+        "section": "5.3",
+        "summary": "用单位圆对称和旋转判断函数名与符号。",
+        "prerequisites": [
+          "m30"
+        ],
+        "page": 188
+      },
+      {
+        "id": "m33",
+        "name": "正弦余弦图像",
+        "chapter": 4,
+        "section": "5.4",
+        "summary": "结合周期、值域、单调区间和对称性读图。",
+        "prerequisites": [
+          "m30",
+          "m16"
+        ],
+        "page": 196
+      },
+      {
+        "id": "m34",
+        "name": "正切函数性质",
+        "chapter": 4,
+        "section": "5.4",
+        "summary": "正切周期为π，定义域和单调区间不能跨越无定义点。",
+        "prerequisites": [
+          "m30",
+          "m33"
+        ],
+        "page": 196
+      },
+      {
+        "id": "m35",
+        "name": "和差角公式",
+        "chapter": 4,
+        "section": "5.5",
+        "summary": "分清正弦与余弦的和差角展开，特别注意符号。",
+        "prerequisites": [
+          "m31",
+          "m32"
+        ],
+        "page": 215
+      },
+      {
+        "id": "m36",
+        "name": "倍角与恒等变换",
+        "chapter": 4,
+        "section": "5.5",
+        "summary": "由和角公式得到倍角关系，变形时关注等价性。",
+        "prerequisites": [
+          "m35"
+        ],
+        "page": 215
+      },
+      {
+        "id": "m37",
+        "name": "振幅周期与相位",
+        "chapter": 4,
+        "section": "5.6",
+        "summary": "对于A sin(ωx+φ)，周期为2π/|ω|，平移量需先提出ω。",
+        "prerequisites": [
+          "m29",
+          "m33"
+        ],
+        "page": 231
+      },
+      {
+        "id": "m38",
+        "name": "三角函数的应用",
+        "chapter": 4,
+        "section": "5.7",
+        "summary": "从周期现象提取参数，说明模型适用范围和实际意义。",
+        "prerequisites": [
+          "m20",
+          "m37"
+        ],
+        "page": 242
+      }
+    ]
+  },
+  "物理": {
+    "subject": "物理",
+    "title": "人教版物理 必修第一册",
+    "edition": "人教版",
+    "chapters": [
+      "运动的描述",
+      "匀变速直线运动的研究",
+      "相互作用 力",
+      "运动和力的关系"
+    ],
+    "source": {
+      "status": "教材封面与完整章节目录已核验",
+      "kind": "目录解析与核心知识整理",
+      "url": "https://www.pep.com.cn/",
+      "pdfPages": 134,
+      "sha256": "8bc4f60f71be424ebe2209c4100ce3a822eab0f7fb2fb7fe27ec5e4db6020fc4",
+      "method": "扫描版目录经视觉识别与人工核对，知识摘要独立整理；非全书逐字OCR",
+      "verifiedAt": "2026-11-15",
+      "toc": [
+        {
+          "name": "第一章 运动的描述",
+          "sections": [
+            {
+              "section": "1.1",
+              "title": "质点 参考系",
+              "page": 11
+            },
+            {
+              "section": "1.2",
+              "title": "时间 位移",
+              "page": 15
+            },
+            {
+              "section": "1.3",
+              "title": "位置变化快慢的描述——速度",
+              "page": 21
+            },
+            {
+              "section": "1.4",
+              "title": "速度变化快慢的描述——加速度",
+              "page": 27
+            }
+          ]
+        },
+        {
+          "name": "第二章 匀变速直线运动的研究",
+          "sections": [
+            {
+              "section": "2.1",
+              "title": "实验：探究小车速度随时间变化的规律",
+              "page": 36
+            },
+            {
+              "section": "2.2",
+              "title": "匀变速直线运动的速度与时间的关系",
+              "page": 39
+            },
+            {
+              "section": "2.3",
+              "title": "匀变速直线运动的位移与时间的关系",
+              "page": 42
+            },
+            {
+              "section": "2.4",
+              "title": "自由落体运动",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "name": "第三章 相互作用——力",
+          "sections": [
+            {
+              "section": "3.1",
+              "title": "重力与弹力",
+              "page": 57
+            },
+            {
+              "section": "3.2",
+              "title": "摩擦力",
+              "page": 63
+            },
+            {
+              "section": "3.3",
+              "title": "牛顿第三定律",
+              "page": 68
+            },
+            {
+              "section": "3.4",
+              "title": "力的合成和分解",
+              "page": 72
+            },
+            {
+              "section": "3.5",
+              "title": "共点力的平衡",
+              "page": 76
+            }
+          ]
+        },
+        {
+          "name": "第四章 运动和力的关系",
+          "sections": [
+            {
+              "section": "4.1",
+              "title": "牛顿第一定律",
+              "page": 83
+            },
+            {
+              "section": "4.2",
+              "title": "实验：探究加速度与力、质量的关系",
+              "page": 88
+            },
+            {
+              "section": "4.3",
+              "title": "牛顿第二定律",
+              "page": 94
+            },
+            {
+              "section": "4.4",
+              "title": "力学单位制",
+              "page": 99
+            },
+            {
+              "section": "4.5",
+              "title": "牛顿运动定律的应用",
+              "page": 104
+            },
+            {
+              "section": "4.6",
+              "title": "超重和失重",
+              "page": 109
+            }
+          ]
+        }
+      ]
+    },
+    "nodes": [
+      {
+        "id": "p01",
+        "name": "质点与参考系",
+        "chapter": 0,
+        "section": "1.1",
+        "summary": "是否可视为质点取决于研究问题；运动描述需先选参考系。",
+        "prerequisites": [],
+        "page": 11
+      },
+      {
+        "id": "p02",
+        "name": "时刻与时间间隔",
+        "chapter": 0,
+        "section": "1.2",
+        "summary": "时刻对应时间轴上的点，时间间隔对应两时刻之差。",
+        "prerequisites": [],
+        "page": 15
+      },
+      {
+        "id": "p03",
+        "name": "位置与位移",
+        "chapter": 0,
+        "section": "1.2",
+        "summary": "位移是末位置减初位置，有方向，与运动路径长度不同。",
+        "prerequisites": [
+          "p01",
+          "p02"
+        ],
+        "page": 15
+      },
+      {
+        "id": "p04",
+        "name": "平均与瞬时速度",
+        "chapter": 0,
+        "section": "1.3",
+        "summary": "平均速度为位移除以时间间隔，平均速率对应路程。",
+        "prerequisites": [
+          "p03"
+        ],
+        "page": 21
+      },
+      {
+        "id": "p05",
+        "name": "加速度",
+        "chapter": 0,
+        "section": "1.4",
+        "summary": "加速度是速度变化量与时间之比，方向与速度变化方向一致。",
+        "prerequisites": [
+          "p04"
+        ],
+        "page": 27
+      },
+      {
+        "id": "p06",
+        "name": "实验测量速度",
+        "chapter": 1,
+        "section": "2.1",
+        "summary": "由相邻位置和时间测平均速度，并近似得到瞬时速度。",
+        "prerequisites": [
+          "p02",
+          "p04"
+        ],
+        "page": 36
+      },
+      {
+        "id": "p07",
+        "name": "速度时间图像",
+        "chapter": 1,
+        "section": "2.2",
+        "summary": "v-t图像斜率表示加速度，与时间轴的有向面积表示位移。",
+        "prerequisites": [
+          "p03",
+          "p05"
+        ],
+        "page": 39
+      },
+      {
+        "id": "p08",
+        "name": "匀变速速度公式",
+        "chapter": 1,
+        "section": "2.2",
+        "summary": "加速度恒定时v=v0+at；先约定正方向，再代入带符号的量。",
+        "prerequisites": [
+          "p05"
+        ],
+        "page": 39
+      },
+      {
+        "id": "p09",
+        "name": "匀变速位移公式",
+        "chapter": 1,
+        "section": "2.3",
+        "summary": "加速度恒定时s=v0t+at²/2，位移不能用at代替。",
+        "prerequisites": [
+          "p07",
+          "p08"
+        ],
+        "page": 42
+      },
+      {
+        "id": "p10",
+        "name": "速度位移关系",
+        "chapter": 1,
+        "section": "2.3",
+        "summary": "匀变速运动可用v²-v0²=2as，适合题目不直接涉及时间时。",
+        "prerequisites": [
+          "p08",
+          "p09"
+        ],
+        "page": 42
+      },
+      {
+        "id": "p11",
+        "name": "自由落体运动",
+        "chapter": 1,
+        "section": "2.4",
+        "summary": "忽略空气阻力，从静止仅受重力时v=gt，h=gt²/2。",
+        "prerequisites": [
+          "p09"
+        ],
+        "page": 47
+      },
+      {
+        "id": "p12",
+        "name": "重力与重心",
+        "chapter": 2,
+        "section": "3.1",
+        "summary": "近地面重力约为mg，方向竖直向下；重心用于等效描述。",
+        "prerequisites": [],
+        "page": 57
+      },
+      {
+        "id": "p13",
+        "name": "弹力与胡克定律",
+        "chapter": 2,
+        "section": "3.1",
+        "summary": "接触且发生弹性形变可能有弹力；弹性限度内F=kx。",
+        "prerequisites": [],
+        "page": 57
+      },
+      {
+        "id": "p14",
+        "name": "滑动摩擦力",
+        "chapter": 2,
+        "section": "3.2",
+        "summary": "有相对滑动时f=μN，N不一定等于mg。",
+        "prerequisites": [
+          "p13"
+        ],
+        "page": 63
+      },
+      {
+        "id": "p15",
+        "name": "静摩擦力",
+        "chapter": 2,
+        "section": "3.2",
+        "summary": "静摩擦力按平衡或运动需求确定，不能一律写成μN。",
+        "prerequisites": [
+          "p13"
+        ],
+        "page": 63
+      },
+      {
+        "id": "p16",
+        "name": "牛顿第三定律",
+        "chapter": 2,
+        "section": "3.3",
+        "summary": "作用力与反作用力同时产生、等大反向，作用在不同物体。",
+        "prerequisites": [
+          "p13"
+        ],
+        "page": 68
+      },
+      {
+        "id": "p17",
+        "name": "力的合成与分解",
+        "chapter": 2,
+        "section": "3.4",
+        "summary": "共点力按矢量规则运算，不能把大小直接相加。",
+        "prerequisites": [
+          "p13"
+        ],
+        "page": 72
+      },
+      {
+        "id": "p18",
+        "name": "受力分析",
+        "chapter": 2,
+        "section": "3.4",
+        "summary": "先确定研究对象，只画受到的力，逐一说明施力物体。",
+        "prerequisites": [
+          "p12",
+          "p13",
+          "p14",
+          "p16"
+        ],
+        "page": 72
+      },
+      {
+        "id": "p19",
+        "name": "共点力的平衡",
+        "chapter": 2,
+        "section": "3.5",
+        "summary": "物体平衡时合力为零，可沿合适方向列分量方程。",
+        "prerequisites": [
+          "p17",
+          "p18"
+        ],
+        "page": 76
+      },
+      {
+        "id": "p20",
+        "name": "牛顿第一定律",
+        "chapter": 3,
+        "section": "4.1",
+        "summary": "合力为零时物体保持静止或匀速直线运动。",
+        "prerequisites": [
+          "p04",
+          "p19"
+        ],
+        "page": 83
+      },
+      {
+        "id": "p21",
+        "name": "惯性与质量",
+        "chapter": 3,
+        "section": "4.1",
+        "summary": "惯性是物体保持原运动状态的性质，质量是惯性大小的量度。",
+        "prerequisites": [
+          "p20"
+        ],
+        "page": 83
+      },
+      {
+        "id": "p22",
+        "name": "探究加速度关系",
+        "chapter": 3,
+        "section": "4.2",
+        "summary": "研究a与F、m关系时采用控制变量方法，并注意实验条件。",
+        "prerequisites": [
+          "p05"
+        ],
+        "page": 88
+      },
+      {
+        "id": "p23",
+        "name": "牛顿第二定律",
+        "chapter": 3,
+        "section": "4.3",
+        "summary": "同一研究对象、同一时刻有合力ma；加速度方向与合力相同。",
+        "prerequisites": [
+          "p05",
+          "p18",
+          "p22"
+        ],
+        "page": 94
+      },
+      {
+        "id": "p24",
+        "name": "力学单位制",
+        "chapter": 3,
+        "section": "4.4",
+        "summary": "统一用国际单位并核对量纲；1N=1kg·m/s²。",
+        "prerequisites": [
+          "p23"
+        ],
+        "page": 99
+      },
+      {
+        "id": "p25",
+        "name": "动力学求解",
+        "chapter": 3,
+        "section": "4.5",
+        "summary": "受力确定加速度，再连接运动学方程求位移或速度。",
+        "prerequisites": [
+          "p23",
+          "p09",
+          "p19"
+        ],
+        "page": 104
+      },
+      {
+        "id": "p26",
+        "name": "超重与失重",
+        "chapter": 3,
+        "section": "4.6",
+        "summary": "超失重看竖直加速度方向，视重变化不表示真实重力改变。",
+        "prerequisites": [
+          "p23",
+          "p12"
+        ],
+        "page": 109
+      }
+    ]
+  }
+}
